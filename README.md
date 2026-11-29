@@ -32,6 +32,7 @@ I build and operate software that people rely on — from applications used dail
 
 | Project | Purpose | Engineering focus |
 |---|---|---|
+| [**Arch Ricing Prayer Times**](https://github.com/Atakan-24/arch-linux-prayer-board) · [Live video](https://atakan-24.github.io/arch-linux-prayer-board/) | Customizable Islamic prayer timetable, wallpaper and compact GTK widget for Linux | Python/GTK/Cairo, X11 and supported Wayland, Arabic numeral artwork, UI previews |
 | [**Team Gold CRM Showcase**](https://github.com/Atakan-24/team-gold-crm-showcase) | Sanitized case study of a production sales CRM | Next.js, TypeScript, Supabase, WebRTC and outreach automation |
 | [**git-secret-scan**](https://github.com/Atakan-24/git-secret-scan) | Detect supported credentials before they reach Git | Pre-commit hook, GitHub Actions and documented benchmarks |
 | [**AutoLM**](https://github.com/Atakan-24/autolm) | Language-model implementation and workflow-generation experiments | Transformer, tokenizer, training pipeline and evaluation |
