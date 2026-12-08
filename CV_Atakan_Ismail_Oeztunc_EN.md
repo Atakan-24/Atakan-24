@@ -35,7 +35,7 @@ Before-and-after comparisons are on the portfolio site.
 
 - **Home-clearance company, Germany:** WordPress site rebuilt as a fast static site from the original photos and texts. Python build and check scripts, self-hosted fonts, no external requests.
 - **Mobile lab service, USA:** Booking website, installable patient app and a clinic portal with ten sections (React, TypeScript, Supabase with row-level security). Live visit tracking, package balances, voice assistant, English and Spanish, privacy pages written with US health-data rules in mind.
-- **Online coaching program:** Discord operations bot in Python (discord.py, SQLite) that runs daily follow-up: a grouped morning list, quiet-student alerts across 150+ channels, event reminders and attendance and form imports. Every automation off until the team switches it on; 244 automated tests; runs as a service on a Linux mini PC.
+- **Remote Rizq, online coaching program:** Discord operations bot in Python (discord.py, SQLite) that runs daily follow-up: a grouped morning list, quiet-student alerts across 150+ channels, event reminders and attendance and form imports. Every automation off until the team switches it on; 244 automated tests; runs as a service on a Linux mini PC.
 - **Home-care agency, USA:** Concept site as one React app that keeps a call running across pages, with a virtual front desk and 225 articles and 48 area pages carried over.
 
 ## Core Technical Skills

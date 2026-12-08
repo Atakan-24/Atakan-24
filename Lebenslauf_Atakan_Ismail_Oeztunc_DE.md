@@ -35,7 +35,7 @@ Vorher/Nachher-Vergleiche stehen auf der Portfolio-Seite.
 
 - **Entrümpelungsfirma, Deutschland:** WordPress-Seite als schnelle statische Seite neu gebaut, aus den Originalfotos und -texten. Build- und Prüfskripte in Python, selbst gehostete Schriften, keine externen Anfragen.
 - **Mobiler Labordienst, USA:** Buchungswebsite, installierbare Patienten-App und ein Klinikportal mit zehn Bereichen (React, TypeScript, Supabase mit Row-Level-Security). Besuch live verfolgen, Paketstand, Sprachassistent, Englisch und Spanisch, Datenschutzseiten mit Blick auf US-Gesundheitsdaten.
-- **Online-Coaching-Programm:** Discord-Bot in Python (discord.py, SQLite) für die tägliche Betreuung: gebündelte Morgenliste, Hinweise auf stille Teilnehmer in über 150 Kanälen, Terminerinnerungen sowie Anwesenheits- und Formularimporte. Jede Automatik aus, bis das Team sie einschaltet; 244 automatische Tests; läuft als Dienst auf einem Linux-Mini-PC.
+- **Remote Rizq, Online-Coaching-Programm:** Discord-Bot in Python (discord.py, SQLite) für die tägliche Betreuung: gebündelte Morgenliste, Hinweise auf stille Teilnehmer in über 150 Kanälen, Terminerinnerungen sowie Anwesenheits- und Formularimporte. Jede Automatik aus, bis das Team sie einschaltet; 244 automatische Tests; läuft als Dienst auf einem Linux-Mini-PC.
 - **Pflegedienst, USA:** Konzeptseite als eine React-App, in der ein Anruf über mehrere Seiten weiterläuft, mit virtueller Rezeption und übernommenen 225 Artikeln und 48 Gebietsseiten.
 
 ## Technische Schwerpunkte
