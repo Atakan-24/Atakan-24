@@ -1,36 +1,14 @@
+<a href="https://atakan-24.github.io/"><img src="assets/portfolio-hero.gif" width="100%" alt="My portfolio: custom software, with an Arch Linux logo made of project names in falling digit rain. Click to open."></a>
+
 ### Hi, I'm Atakan Ismail Öztunç 👋
 
-I build and operate software that people rely on — from applications used daily by real teams to automated data pipelines and AI-powered systems. My work spans full-stack development, integrations, and automation, taking projects from the initial idea to deployment and keeping them running in practice.
+I build custom software for businesses: booking apps, client portals, Discord bots and tools for AI assistants, connected to the software they already use. I take a project from the first call to a live system and keep it running.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-29_systems-7dd3c0?style=flat-square)](https://atakan-24.github.io/)
-[![Ask me directly](https://img.shields.io/badge/Ask_me_directly-AI_chat-7dd3c0?style=flat-square)](https://atakan-24.github.io/#frag-mich)
+[![Portfolio](https://img.shields.io/badge/Portfolio-website-7dd3c0?style=flat-square)](https://atakan-24.github.io/)
+[![Project library](https://img.shields.io/badge/Project_library-screens_and_details-7dd3c0?style=flat-square)](https://atakan-24.github.io/projects/?lang=en)
+[![FAQ](https://img.shields.io/badge/FAQ-quick_answers-7dd3c0?style=flat-square)](https://atakan-24.github.io/#frag-mich)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/atakan-ismail-%C3%B6ztun%C3%A7-8b9574426/)
 [![Email](https://img.shields.io/badge/Email-atakanfisc%40gmail.com-000000?style=flat-square&logo=gmail&logoColor=white)](mailto:atakanfisc@gmail.com)
-
-#### Resume / CV
-
-| Version | Markdown (GitHub) | PDF (application) | DOCX (editable) |
-|---|---|---|---|
-| 🇬🇧 **English CV** | [View](./CV_Atakan_Ismail_Oeztunc_EN.md) | [Open / download](./CV_Atakan_Ismail_Oeztunc_EN.pdf) | [Download](./CV_Atakan_Ismail_Oeztunc_EN.docx) |
-| 🇩🇪 **Deutscher Lebenslauf** | [Öffnen](./Lebenslauf_Atakan_Ismail_Oeztunc_DE.md) | [Öffnen / herunterladen](./Lebenslauf_Atakan_Ismail_Oeztunc_DE.pdf) | [Herunterladen](./Lebenslauf_Atakan_Ismail_Oeztunc_DE.docx) |
-| 🌐 **Portfolio** | - | [atakan-24.github.io](https://atakan-24.github.io/) | - |
-
-> The CV is maintained in three formats, each for a different purpose: **Markdown** is the GitHub/developer-facing version, **PDF** is the final, application-ready file, and **DOCX** is the editable master used to produce both. Content is kept identical across all three; only the format differs.
-
-#### Tech Stack
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Telnyx WebRTC](https://img.shields.io/badge/Telnyx-WebRTC-1a1a2e?style=flat-square)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Discord](https://img.shields.io/badge/discord.py-5865F2?style=flat-square&logo=discord&logoColor=white)
-![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white)
-![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white)
 
 #### Featured Projects
 
@@ -62,13 +40,35 @@ I build and operate software that people rely on — from applications used dail
 | [**gitingest**](https://github.com/Atakan-24/gitingest) | Repository-to-text tool |
 | [**fahm**](https://github.com/Atakan-24/fahm) | Arabic vocabulary practice with spaced repetition |
 
+#### Resume / CV
+
+| Version | Markdown (GitHub) | PDF (application) | DOCX (editable) |
+|---|---|---|---|
+| 🇬🇧 **English CV** | [View](./CV_Atakan_Ismail_Oeztunc_EN.md) | [Open / download](./CV_Atakan_Ismail_Oeztunc_EN.pdf) | [Download](./CV_Atakan_Ismail_Oeztunc_EN.docx) |
+| 🇩🇪 **Deutscher Lebenslauf** | [Öffnen](./Lebenslauf_Atakan_Ismail_Oeztunc_DE.md) | [Öffnen / herunterladen](./Lebenslauf_Atakan_Ismail_Oeztunc_DE.pdf) | [Herunterladen](./Lebenslauf_Atakan_Ismail_Oeztunc_DE.docx) |
+| 🌐 **Portfolio** | - | [atakan-24.github.io](https://atakan-24.github.io/) | - |
+
+#### Tech Stack
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Telnyx WebRTC](https://img.shields.io/badge/Telnyx-WebRTC-1a1a2e?style=flat-square)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Discord](https://img.shields.io/badge/discord.py-5865F2?style=flat-square&logo=discord&logoColor=white)
+![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white)
+![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white)
 
 ---
 
 #### Working together
 
 I also build and ship this kind of work for other businesses through
-[teamgoldllc.de](https://teamgoldllc.de) — production web systems,
+[teamgoldllc.de](https://teamgoldllc.de): production web systems,
 automation, and the infrastructure that keeps them running.
 
 [![Book a call](https://img.shields.io/badge/Book_a_30--min_call-cal.com-000000?style=flat-square&logo=googlecalendar&logoColor=white)](https://cal.com/atakanoztunc/30min)
@@ -96,16 +96,16 @@ I run a small team of AI agents on my own machines and stay the one who decides.
 - Every project has a `HANDOFF.md`: one agent at a time, with what is done, what is next and how to test it.
 - Six machines (macOS, two mini PCs, Kali, BlackArch, Windows Server) back up to their own Git repos every 15 minutes and share one instruction file. → [**multi-machine-agent-sync**](https://github.com/Atakan-24/multi-machine-agent-sync)
 
-<details><summary><strong>My journey</strong> — a non-traditional path into engineering</summary>
+<details><summary><strong>My journey</strong>: a non-traditional path into engineering</summary>
 <br>
 
-Before writing code, I spent a few years running online businesses —
+Before writing code, I spent a few years running online businesses:
 e-commerce, affiliate marketing, a YouTube channel. That's where I learned
 to get someone's attention and turn it into a paying customer, long
 before I could write a line of code.
 
 Around 20 I started learning to code, at first alongside that work. At 22
-I moved to Egypt and shifted my focus fully to software — freelance client
+I moved to Egypt and shifted my focus fully to software: freelance client
 work first, then building the acquisition systems (cold calling, AI voice
 calling, email and outreach) for my own business, Team Gold. Most of what's
 above grew out of that: I don't build software in the abstract, I build it
