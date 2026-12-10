@@ -22,10 +22,8 @@ I build custom software for businesses: booking apps, client portals, Discord bo
 | [**Arch Ricing Prayer Times**](https://github.com/Atakan-24/arch-linux-prayer-board) · [Live video](https://atakan-24.github.io/arch-linux-prayer-board/) | Customizable Islamic prayer timetable, wallpaper and compact GTK widget for Linux | Python/GTK/Cairo, X11 and supported Wayland, Arabic numeral artwork, UI previews |
 | [**Team Gold CRM Showcase**](https://github.com/Atakan-24/team-gold-crm-showcase) | Sanitized case study of a production sales CRM | Next.js, TypeScript, Supabase, WebRTC and outreach automation |
 | [**AI Voice Agent + Demo Videos**](https://github.com/Atakan-24/ai-voice-agent-demo) | Hands-on case study of an AI phone receptionist and its video pipeline | Telnyx voice, text-to-speech, HTML-to-video, bilingual EN/DE |
-| [**git-secret-scan**](https://github.com/Atakan-24/git-secret-scan) | Detect supported credentials before they reach Git | Pre-commit hook, GitHub Actions and documented benchmarks |
-| [**Windows Screen Time Manager**](https://github.com/Atakan-24/windows-screen-time-manager) | Screen-time and parental controls for Windows | PowerShell, SYSTEM tasks, sessions, ACLs and Win32/.NET |
 
-<details><summary><strong>More projects (10)</strong></summary>
+<details><summary><strong>More projects (12)</strong></summary>
 
 | Project | Focus |
 |---|---|
@@ -39,6 +37,8 @@ I build custom software for businesses: booking apps, client portals, Discord bo
 | [**yt-transcript**](https://github.com/Atakan-24/yt-transcript) | Transcript extraction with multiple fallback paths |
 | [**gitingest**](https://github.com/Atakan-24/gitingest) | Repository-to-text tool |
 | [**fahm**](https://github.com/Atakan-24/fahm) | Arabic vocabulary practice with spaced repetition |
+| [**git-secret-scan**](https://github.com/Atakan-24/git-secret-scan) | Detect supported credentials before they reach Git |
+| [**Windows Screen Time Manager**](https://github.com/Atakan-24/windows-screen-time-manager) | Screen-time and parental controls for Windows |
 
 </details>
 
