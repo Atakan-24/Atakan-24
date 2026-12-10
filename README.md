@@ -80,15 +80,6 @@ automation, and the infrastructure that keeps them running.
 
 ---
 
-#### Goals & Direction (2026-2027)
-
-Why I didn't take a conventional apprenticeship route into IT, what I'm actually working toward over the next 12 months, and what happens if the plan doesn't work out.
-
-| Version | Markdown (GitHub) | PDF | DOCX (editable) |
-|---|---|---|---|
-| 🇬🇧 **English** | [View](./My_Goals_2026_2027_EN.md) | [Open / download](./My_Goals_2026_2027_EN.pdf) | [Download](./My_Goals_2026_2027_EN.docx) |
-| 🇩🇪 **Deutsch** | [Öffnen](./Meine_Ziele_2026_2027_DE.md) | [Öffnen / herunterladen](./Meine_Ziele_2026_2027_DE.pdf) | [Herunterladen](./Meine_Ziele_2026_2027_DE.docx) |
-
 #### How I work
 
 I run a small team of AI agents on my own machines and stay the one who decides.
