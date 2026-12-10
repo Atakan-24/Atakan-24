@@ -25,7 +25,7 @@ I build custom software for businesses: booking apps, client portals, Discord bo
 | [**git-secret-scan**](https://github.com/Atakan-24/git-secret-scan) | Detect supported credentials before they reach Git | Pre-commit hook, GitHub Actions and documented benchmarks |
 | [**Windows Screen Time Manager**](https://github.com/Atakan-24/windows-screen-time-manager) | Screen-time and parental controls for Windows | PowerShell, SYSTEM tasks, sessions, ACLs and Win32/.NET |
 
-<details><summary><strong>More projects (11)</strong></summary>
+<details><summary><strong>More projects (10)</strong></summary>
 
 | Project | Focus |
 |---|---|
@@ -34,7 +34,6 @@ I build custom software for businesses: booking apps, client portals, Discord bo
 | [**multi-machine-agent-sync**](https://github.com/Atakan-24/multi-machine-agent-sync) | Shared context and Git backup for Claude Code and Codex across macOS, Linux and Windows |
 | [**AutoLM**](https://github.com/Atakan-24/autolm) | Language model from scratch plus an eval harness for generated n8n workflows |
 | **Blackspire Dominion** (private source) | Offline fantasy story game for browser and phone: React, TypeScript, Vite, installable, unit and browser tests |
-| **Video studio** and **newsletter workflow** (private) | HTML-to-video production and a self-healing newsletter pipeline |
 | [**linux-werkzeuge**](https://github.com/Atakan-24/linux-werkzeuge) | Linux workstation tooling and service-hardening examples |
 | [**portfolio-tracker**](https://github.com/Atakan-24/portfolio-tracker) | Portfolio analytics and a grounded AI chat |
 | [**yt-transcript**](https://github.com/Atakan-24/yt-transcript) | Transcript extraction with multiple fallback paths |
@@ -86,13 +85,7 @@ automation, and the infrastructure that keeps them running.
 
 #### How I work
 
-I run a small team of AI agents on my own machines and stay the one who decides.
-
-- **Hermes** is the main agent, on my Mac and on an always-on Arch Linux mini PC. It plans, reports in Discord and leaves money, access and deletions to me.
-- **Codex** does the browser and research runs on a second mini PC. A Discord `/notaus` command stops it without any AI in the loop.
-- **Claude Code** builds and reviews code, and has to show test results before calling something done.
-- Every project has a `HANDOFF.md`: one agent at a time, with what is done, what is next and how to test it.
-- Six machines (macOS, two mini PCs, Kali, BlackArch, Windows Server) back up to their own Git repos every 15 minutes and share one instruction file. → [**multi-machine-agent-sync**](https://github.com/Atakan-24/multi-machine-agent-sync)
+My AI agent setup across all my machines: [**multi-machine-agent-sync**](https://github.com/Atakan-24/multi-machine-agent-sync)
 
 <details><summary><strong>My journey</strong>: a non-traditional path into engineering</summary>
 <br>
