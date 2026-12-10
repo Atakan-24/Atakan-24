@@ -7,6 +7,7 @@ I build custom software for businesses: booking apps, client portals, Discord bo
 [![Portfolio](https://img.shields.io/badge/Portfolio-website-7dd3c0?style=flat-square)](https://atakan-24.github.io/)
 [![Project library](https://img.shields.io/badge/Project_library-screens_and_details-7dd3c0?style=flat-square)](https://atakan-24.github.io/projects/?lang=en)
 [![FAQ](https://img.shields.io/badge/FAQ-quick_answers-7dd3c0?style=flat-square)](https://atakan-24.github.io/#frag-mich)
+[![TEAM GOLD LLC](https://img.shields.io/badge/TEAM_GOLD_LLC-teamgoldllc.de-c9a227?style=flat-square)](https://teamgoldllc.de)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/atakan-ismail-%C3%B6ztun%C3%A7-8b9574426/)
 [![Email](https://img.shields.io/badge/Email-atakanfisc%40gmail.com-000000?style=flat-square&logo=gmail&logoColor=white)](mailto:atakanfisc@gmail.com)
 
@@ -66,6 +67,8 @@ I build custom software for businesses: booking apps, client portals, Discord bo
 ---
 
 #### Working together
+
+<a href="https://teamgoldllc.de"><img src="assets/teamgold.gif" width="420" alt="TEAM GOLD LLC website: AI employees for local businesses. Click to open teamgoldllc.de."></a>
 
 I also build and ship this kind of work for other businesses through
 [teamgoldllc.de](https://teamgoldllc.de): production web systems,
