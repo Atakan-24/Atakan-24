@@ -25,7 +25,7 @@ I build custom software for businesses: booking apps, client portals, Discord bo
 | [**git-secret-scan**](https://github.com/Atakan-24/git-secret-scan) | Detect supported credentials before they reach Git | Pre-commit hook, GitHub Actions and documented benchmarks |
 | [**Windows Screen Time Manager**](https://github.com/Atakan-24/windows-screen-time-manager) | Screen-time and parental controls for Windows | PowerShell, SYSTEM tasks, sessions, ACLs and Win32/.NET |
 
-#### More Projects
+<details><summary><strong>More projects (11)</strong></summary>
 
 | Project | Focus |
 |---|---|
@@ -40,6 +40,10 @@ I build custom software for businesses: booking apps, client portals, Discord bo
 | [**yt-transcript**](https://github.com/Atakan-24/yt-transcript) | Transcript extraction with multiple fallback paths |
 | [**gitingest**](https://github.com/Atakan-24/gitingest) | Repository-to-text tool |
 | [**fahm**](https://github.com/Atakan-24/fahm) | Arabic vocabulary practice with spaced repetition |
+
+</details>
+
+**[All projects with screens and details in my project library →](https://atakan-24.github.io/projects/?lang=en)**
 
 #### Resume / CV
 
