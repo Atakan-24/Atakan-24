@@ -68,7 +68,7 @@ I build custom software for businesses: booking apps, client portals, Discord bo
 
 #### Working together
 
-<a href="https://teamgoldllc.de"><img src="assets/teamgold.gif" width="420" alt="TEAM GOLD LLC website: AI employees for local businesses. Click to open teamgoldllc.de."></a>
+<a href="https://teamgoldllc.de"><img src="assets/teamgold.svg" width="100%" alt="TEAM GOLD. Click to open teamgoldllc.de."></a>
 
 I also build and ship this kind of work for other businesses through
 [teamgoldllc.de](https://teamgoldllc.de): production web systems,
