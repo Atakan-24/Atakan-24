@@ -1,89 +1,53 @@
 # Atakan Ismail Öztunç
 
-**Software Engineer | AI Products & Automation**
+**Software Engineer, AI Products and Automation**
 
-Remote | Open to international opportunities
+Remote, available as a contractor | atakanfisc@gmail.com
 
-**Email:** atakanfisc@gmail.com  |  **GitHub:** https://github.com/Atakan-24  |  **Portfolio:** https://atakan-24.github.io/
+[github.com/Atakan-24](https://github.com/Atakan-24) | [atakan-24.github.io](https://atakan-24.github.io/) | [LinkedIn](https://www.linkedin.com/in/atakan-ismail-%C3%B6ztun%C3%A7-8b9574426/)
 
-## Profile
+## Summary
 
-Software engineer with about three years of hands-on product development. I design, build and operate complete systems: a native macOS recorder that AI assistants can control, a sales CRM with browser calling, voice assistants that take enquiries and book appointments, a patient app with a clinic portal, a Discord operations bot, and websites for local businesses. I work across the whole chain from idea and architecture to testing, deployment and operation, and I document what I build and what it deliberately does not do.
+I have been building and running software since 2023: web apps, a Mac app, Discord bots and voice assistants. Open to full-stack and AI engineering roles and to contract work.
 
-## Selected Products
+## Selected projects
 
-### Simple REC | Native macOS app, Swift / AppKit | Public beta | simplerec.teamgoldllc.de
+### Patient app and clinic portal (client: mobile lab service, USA)
 
-- Meeting and screen recorder for Mac whose output AI assistants can read and edit: screen, system sound and microphone become a timeline of apps, on-screen text and speech.
-- Built-in editor with transcript, focus zoom and style library; local transcription and text recognition, nothing leaves the Mac.
-- MCP server so Claude Code, Codex or Cursor can work with recordings ("cut the pauses out of my last video").
-- Product website live in English and German, free beta (0.9.8) with a 30-day trial and in-app updates.
+- Built a booking website, an installable patient app and a ten-section clinic portal, in English and Spanish.
+- React, TypeScript and Supabase with row-level security.
 
-### Team Gold CRM | Next.js, TypeScript, Supabase, Telnyx WebRTC
+### Discord operations bot (client: Remote Rizq, online coaching)
 
-- Sales CRM for cold outreach with lead collection and scoring, calling in the browser and email follow-up.
-- Call review with human approval and outreach automation. A sanitized public case study with synthetic data is on GitHub.
+- Built a Python bot that flags quiet students across 150+ channels, sends event reminders and imports attendance and form data.
+- Covered by 244 automated tests.
 
-### Voice assistant "Alex" | Telnyx, text-to-speech, React
+### Simple REC (own product, public beta)
 
-- AI phone and web receptionist that captures enquiries, confirms details and offers appointment slots, in English and German.
-- Built into the client demos below; public demo with a guided call and video pipeline on GitHub.
-
-## Client Work
-
-Before-and-after comparisons are on the portfolio site.
-
-- **Home-clearance company, Germany:** WordPress site rebuilt as a fast static site from the original photos and texts. Python build and check scripts, self-hosted fonts, no external requests.
-- **Mobile lab service, USA:** Booking website, installable patient app and a clinic portal with ten sections (React, TypeScript, Supabase with row-level security). Live visit tracking, package balances, voice assistant, English and Spanish, privacy pages written with US health-data rules in mind.
-- **Remote Rizq, online coaching program:** Discord operations bot in Python (discord.py, SQLite) that runs daily follow-up: a grouped morning list, quiet-student alerts across 150+ channels, event reminders and attendance and form imports. Every automation off until the team switches it on; 244 automated tests; runs as a service on a Linux mini PC.
-- **Home-care agency, USA:** Concept site as one React app that keeps a call running across pages, with a virtual front desk and 225 articles and 48 area pages carried over.
-
-## Core Technical Skills
-
-- **Languages:** Swift, TypeScript, JavaScript / Node.js, Python
-- **Web & product:** React, Vite, Next.js, full-stack applications, bilingual sites, accessibility and performance basics
-- **Backend & data:** PostgreSQL, Supabase, SQLite, REST APIs, Telnyx voice and messaging, Resend email, Discord bots (discord.py)
-- **Infrastructure:** Linux servers (Arch, Ubuntu), Tailscale, systemd and launchd services, Vercel, Git-based backups across six machines
-- **AI & automation:** LLM applications, voice agents, MCP servers, agent workflows, evaluation and guardrails
-- **Quality & reliability:** Testing, CI/CD, regression prevention, secret scanning, fail-closed design
-- **Media:** HTML-to-video production, speech synthesis, local transcription
+- Built a Mac recorder in Swift whose screen and meeting recordings AI assistants can read and edit. Transcription runs locally.
+- [simplerec.teamgoldllc.de](https://simplerec.teamgoldllc.de)
 
 ## Experience
 
-### Software Engineer & Builder | Team Gold LLC | 2023 - Present
+### Software Engineer, self-employed (Team Gold LLC)
 
-- Build and run the software behind Team Gold's own business and its client projects: CRM, voice assistants, websites and automation.
-- Ship products end to end: native app, web apps, backend services, deployment and monitoring.
-- Maintain public repositories with documentation, tests, CI workflows, architectural decisions and stated limitations.
-- Run a small team of AI agents on my own machines: Hermes plans and reports in Discord, Codex does browser and research runs on a mini PC, Claude Code builds and reviews. Shared memory and Git backups across macOS, Linux and Windows.
+2023 to present
 
-### Online Business | E-commerce, affiliate marketing, content | Earlier and ongoing
+- Built a sales CRM for cold outreach with lead scoring, calling in the browser and email follow-up (Next.js, TypeScript, Supabase, Telnyx).
+- Built phone and web voice assistants that take enquiries and offer appointment slots in English and German.
 
-- Ran online businesses across e-commerce, affiliate marketing and a YouTube channel.
-- Built a commercial view of offers, customer behavior, acquisition and experimentation that shapes how I design products.
+### Online business, self-employed
 
-## How I Work
+Ongoing
 
-- I prefer small, explicit systems that are easy to verify.
-- I treat "it works" as a hypothesis until tests and failure handling support it.
-- I use AI coding agents deliberately, with specifications and verification instead of blind acceptance. Each project has a handoff file so only one agent works on it at a time, and money, access and deletions stay with me.
-- I write down why a design exists, what trade-offs were made and what broke.
+- E-commerce, affiliate marketing and a YouTube channel, where I learned offers and customer acquisition first-hand.
 
-## Public Engineering Work
+## Skills
 
-- **git-secret-scan** (Python): pre-commit hook and GitHub Action against leaked keys, 98 tests, measured benchmark.
-- **multi-machine-agent-sync:** shared context and Git backups for Claude Code and Codex across macOS, Linux and Windows.
-- **Hermes Ricing** and **Arch Ricing Prayer Times** (Python, GTK): Quran memorization plugins for an agent desktop app and a prayer-time wallpaper for Linux, both released.
-- **gh-radar** (Python): read-only GitHub digest. More small tools on GitHub: github.com/Atakan-24.
+- Languages: TypeScript, JavaScript, Python, Swift
+- Web and data: React, Next.js, Node.js, PostgreSQL, Supabase, SQLite, REST APIs
+- Operations and AI: Linux, Vercel, CI/CD, automated testing, LLM applications, voice agents, MCP servers
 
 ## Education
 
-**Technical College Entrance Qualification (Fachabitur) | Metalltechnik** | Completed
-
-## Open To
-
-AI Engineer | Product Engineer | Full-Stack Engineer | Contract Software Engineer | Technical Consultant
-
-## Links
-
-GitHub: https://github.com/Atakan-24 | Portfolio: https://atakan-24.github.io/ | Email: atakanfisc@gmail.com
+Technical College Entrance Qualification (Fachabitur), metal engineering
